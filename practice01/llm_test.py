@@ -5,7 +5,7 @@ import http.client
 from urllib.parse import urlparse
 from dotenv import load_dotenv
 
-load_dotenv(dotenv_path=r"D:\课程\人工智能提示\AI MODEL\env.env")
+load_dotenv(dotenv_path=r"D:\课程\人工智能提示\msd\env.env")
 
 BASE_URL = os.getenv("BASE_URL")
 API_KEY = os.getenv("API_KEY")
